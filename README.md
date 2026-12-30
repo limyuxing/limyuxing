@@ -1,391 +1,124 @@
-👋 Hi, I’m Lim Yu Xing!
+<!-- ============================================================
+  Replace every [PLACEHOLDER] and YOUR_... value before publishing.
+============================================================= -->
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Computing+Student+%40+UTM;Aspiring+Cybersecurity+Professional;Exploring+AI+%26+Emerging+Technologies;Learning+Today%2C+Building+Tomorrow!" alt="Typing SVG" />
-<br/>
-<img src="https://img.shields.io/badge/University-Universiti%20Teknologi%20Malaysia-0B3D91?style=for-the-badge&logo=academia&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-Computing-6C63FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Location-Malaysia-00A896?style=for-the-badge" />
 
-Learning • Innovating • Developing • Growing
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:6C63FF&height=220&section=header&text=Lim%20Yu%20Xing&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=University%20Student%20%7C%20Malaysia&descAlignY=60" width="100%" alt="Lim Yu Xing, university student in Malaysia" />
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Yu+Xing+%F0%9F%91%8B;University+Student+in+Malaysia;Design+Thinking+Project%3A+StudyMateAI;Welcome+to+my+portfolio" alt="Typing introduction" />
 
-⸻
-
-<!-- ABOUT ME -->
-<div align="center">
-
-🌌 ABOUT ME
-
-</div>
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=8&section=header" width="100%" />
-</div>
-<table>
-<tr>
-<td width="65%" bgcolor="#10172A">
-
-👨‍💻 Who Am I?
-
-Hello! I’m Lim Yu Xing, a computing student at Universiti Teknologi Malaysia (UTM) with a growing passion for technology, software development and cybersecurity.
-
-I believe that technology is not just about writing code; it is about understanding problems, developing creative solutions and making a meaningful impact.
-
-Currently, I’m developing my programming fundamentals, strengthening my technical knowledge and exploring how emerging technologies can solve real-world challenges.
-
-🎯 My Goals
-
-* Strengthen my programming and problem-solving abilities.
-* Build a solid foundation in cybersecurity and network security.
-* Explore Artificial Intelligence and Internet of Things (IoT).
-* Develop practical projects and meaningful technical solutions.
-* Continuously improve my communication, teamwork and technical skills.
-
-</td>
-<td width="35%" bgcolor="#172554" align="center">
-
-⚡ Quick Profile
-
-🎓 Education
-
-Universiti Teknologi Malaysia
-
-💻 Currently Learning
-
-C++ Programming
-
-🔐 Main Interest
-
-Cybersecurity
-
-🚀 Current Project
-
-StudyMateAI
-
-🌏 Based In
-
-Malaysia
-
-</td>
-</tr>
-</table>
-
-⸻
-
-<!-- TECHNICAL SKILLS -->
-<div align="center">
-
-💻 TECHNICAL SKILLS
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,100:0891B2&height=8&section=header" width="100%" />
-</div>
-<table>
-<tr>
-<td bgcolor="#111827" width="50%">
-
-👨‍💻 Programming
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp&theme=dark" />
+<p>
+  <img src="https://img.shields.io/badge/Location-Malaysia-6C63FF?style=for-the-badge" alt="Malaysia" />
+  <img src="https://img.shields.io/badge/Project-StudyMateAI-00B4D8?style=for-the-badge" alt="StudyMateAI" />
+  <img src="https://komarev.com/ghpvc/?username=limyuxing&style=for-the-badge&color=302B63&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-* C++ Programming
-* Basic programming concepts
-* Functions and arrays
-* Conditional statements and loops
-* Problem-solving fundamentals
-
-</td>
-<td bgcolor="#172554" width="50%">
-
-🎨 Design & Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=figma,github,vscode&theme=dark" />
+<p>
+  <a href="#about">About</a> •
+  <a href="#skills">Skills</a> •
+  <a href="#research">Research</a> •
+  <a href="#projects">Projects</a> •
+  <a href="#stats">Stats</a> •
+  <a href="#achievements">Achievements</a> •
+  <a href="#contact">Contact</a>
 </p>
 
-* Figma UI/UX Prototyping
-* GitHub and Markdown
-* Project documentation
-* Video Editing
-* Technical presentations
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#164E63">
-
-🔧 Computer & Technology
-
-* PC Hardware Assembly
-* Computer Components
-* Digital Logic Fundamentals
-* Basic Networking Concepts
-* Technology and Information Systems
-
-</td>
-<td bgcolor="#312E81">
-
-🤝 Professional Skills
-
-* Problem Solving
-* Critical Thinking
-* Team Collaboration
-* Communication
-* Time Management
-* Attention to Detail
-
-</td>
-</tr>
-</table>
-<p align="center">
-<img src="https://img.shields.io/badge/Always-Learning-06B6D4?style=flat-square" />
-<img src="https://img.shields.io/badge/Always-Improving-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/Always-Creating-10B981?style=flat-square" />
-</p>
-
-⸻
-
-<!-- RESEARCH INTERESTS -->
-<div align="center">
-
-🔬 RESEARCH INTERESTS
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,100:0F766E&height=8&section=header" width="100%" />
-</div>
-<table>
-<tr>
-<td bgcolor="#0F3345" width="50%">
-
-🔐 Cybersecurity
-
-Interested in understanding digital security, protecting information systems and exploring security challenges in modern computing environments.
-
-</td>
-<td bgcolor="#172554" width="50%">
-
-🌐 Network Security
-
-Exploring computer networks, communication systems and the fundamental concepts behind secure network infrastructure.
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#312E81">
-
-🤖 Artificial Intelligence
-
-Interested in AI applications, intelligent systems and how AI can support human decision-making and productivity.
-
-</td>
-<td bgcolor="#164E63">
-
-📡 Internet of Things
-
-Exploring connected devices, sensors, automation and the integration of physical systems with digital technologies.
-
-</td>
-</tr>
-</table>
-
-⸻
-
-<!-- FEATURED PROJECTS -->
-<div align="center">
-
-🚀 FEATURED PROJECTS
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14532D,100:0F766E&height=8&section=header" width="100%" />
 </div>
 
-01. 📚 StudyMateAI — Design Thinking Project
+<a id="about"></a>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:141E30,100:243B55&height=90&text=%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20About%20Me&fontSize=34&fontColor=ffffff" width="100%" alt="About Me" />
 
-<table>
-<tr>
-<td bgcolor="#102D24">
+I am a university student in Malaysia studying **[YOUR PROGRAMME]** at **[YOUR UNIVERSITY]**. This profile is where I share my projects and learning journey.
 
-An AI-powered student productivity and academic planning concept.
+| | |
+|---|---|
+| 🎓 **Education** | [Programme, university, expected graduation year] |
+| 💼 **Experience** | [Internship, part-time, club or volunteer experience] |
+| 🌱 **Currently learning** | [Topic or technology] |
+| 🎯 **Career goal** | [The role or field you are aiming for] |
 
-StudyMateAI is a Design Thinking project developed to address the challenges students face when managing multiple academic responsibilities, including assignments, examinations, coursework and extracurricular activities.
+<a id="skills"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11998E,100:38EF7D&height=90&text=%F0%9F%9B%A0%EF%B8%8F%20Technical%20Skills&fontSize=34&fontColor=ffffff" width="100%" alt="Technical Skills" />
 
-Project Objectives:
-
-* Help students organize academic responsibilities.
-* Support task prioritization and time management.
-* Provide suggestions for planning daily schedules.
-* Improve students’ ability to manage competing commitments.
-
-My Contributions:
-
-* Participated in the Design Thinking project.
-* Worked on Phase 4 and Phase 5.
-* Contributed to the development and presentation of the project.
-* Responsible for video editing.
-
-Tools: Figma · Design Thinking · Video Editing
-
-Project Repository: [Add StudyMateAI repository link here]
-
-</td>
-</tr>
-</table>
-
-02. 🖥️ PC Assembly Project
-
-<table>
-<tr>
-<td bgcolor="#172554">
-
-A practical computer hardware project involving the identification, understanding and assembly of essential computer components.
-
-Topics Covered:
-
-* CPU and cooling systems
-* Motherboard
-* RAM
-* Hard Disk Drive (HDD)
-* Power Supply Unit (PSU)
-* Computer hardware functions
-
-Skills Developed: Hardware knowledge · Teamwork · Technical documentation
-
-Project Repository: [Add repository link here]
-
-</td>
-</tr>
-</table>
-
-03. 💻 C++ Programming Exercises
-
-<table>
-<tr>
-<td bgcolor="#312E81">
-
-A collection of programming exercises developed while strengthening my understanding of C++ and fundamental programming concepts.
-
-Topics Explored:
-
-* Functions and function overloading
-* Arrays and multidimensional arrays
-* Loops and conditional statements
-* Input validation
-* Basic algorithm development
-* Problem-solving techniques
-
-Language: C++
-
-Project Repository: [Add repository link here]
-
-</td>
-</tr>
-</table>
-
-04. 🌱 IoT in Action — Industry Talk Report
-
-<table>
-<tr>
-<td bgcolor="#164E63">
-
-An academic report exploring the applications of Internet of Things technology in real-world smart agriculture solutions.
-
-Topics Explored:
-
-* IoT architecture
-* Sensors and actuators
-* ESP32 and Wi-Fi connectivity
-* Smart agriculture
-* AIoT and autonomous systems
-
-Project Repository: [Add repository link here]
-
-</td>
-</tr>
-</table>
-
-⸻
-
-<!-- GITHUB STATISTICS -->
 <div align="center">
 
-📊 GITHUB STATISTICS
+| Area | My skills |
+|:---:|:---:|
+| **Programming** | ![Add](https://img.shields.io/badge/ADD_LANGUAGE-555555?style=for-the-badge) |
+| **Web / App** | ![Add](https://img.shields.io/badge/ADD_FRAMEWORK-555555?style=for-the-badge) |
+| **Database** | ![Add](https://img.shields.io/badge/ADD_DATABASE-555555?style=for-the-badge) |
+| **Tools** | ![Add](https://img.shields.io/badge/ADD_TOOL-555555?style=for-the-badge) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4C1D95,100:312E81&height=8&section=header" width="100%" />
-<br/>
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=limyuxing&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limyuxing&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" />
-<br/>
-<img width="70%" src="https://streak-stats.demolab.com?user=limyuxing&theme=tokyonight&hide_border=true&border_radius=12" />
-<br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=limyuxing&theme=tokyonight" width="95%" />
-</div>
-
-⸻
-
-<!-- ACHIEVEMENTS -->
-<div align="center">
-
-🏆 ACHIEVEMENTS & LEARNING MILESTONES
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C2D12,100:9A3412&height=8&section=header" width="100%" />
-</div>
-<table>
-<tr>
-<td bgcolor="#451A03">
-
-🎓 Academic Development
-
-* Pursuing computing studies at Universiti Teknologi Malaysia.
-* Developing programming and technical knowledge.
-* Exploring cybersecurity and emerging technologies.
-
-</td>
-<td bgcolor="#7C2D12">
-
-🛠️ Practical Experience
-
-* Completed hands-on PC assembly activities.
-* Participated in Design Thinking project development.
-* Developed UI/UX prototypes using Figma.
-* Created technical reports and project documentation.
-
-</td>
-</tr>
-</table>
-
-My Philosophy:
-
-Every project is an opportunity to learn something new. Every challenge is an opportunity to become better.
-
-⸻
-
-<!-- CONTACT -->
-<div align="center">
-
-📬 CONTACT & CONNECT
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F2937,100:334155&height=8&section=header" width="100%" />
-
-I’m always interested in learning, exchanging ideas and connecting with people who share an interest in technology.
-
-<br/>
-<a href="https://github.com/limyuxing">
-<img src="https://img.shields.io/badge/GitHub-limyuxing-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:YOUR_EMAIL_ADDRESS">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=120&section=footer&text=Thanks%20for%20Visiting!&fontSize=25&fontColor=FFFFFF&animation=fadeIn" width="100%" />
-
-⭐ Thanks for visiting my GitHub profile!
-
-Learning continuously. Building confidently. Growing together.
+<!-- Technology icons: keep only what you can really use, then remove these comment marks.
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode,figma" alt="Tech icons" />
+-->
 
 </div>
 
+<a id="research"></a>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:8E2DE2,100:4A00E0&height=110&text=%F0%9F%94%AC%20Research%20Interests&fontSize=32&fontColor=ffffff&fontAlign=68&fontAlignY=35" width="100%" alt="Research Interests" />
 
+- 🔹 **[Interest 1]:** [Why it interests you]
+- 🔹 **[Interest 2]:** [A question you want to explore]
+- 🔹 **[Interest 3]:** [A problem you want to help solve]
 
+<a id="projects"></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FC466B,100:3F5EFB&height=130&text=%F0%9F%9A%80%20Featured%20Project&fontSize=36&fontColor=ffffff&fontAlignY=45" width="100%" alt="Featured Project" />
 
+<div align="center">
+
+### 📚 StudyMateAI
+**Design Thinking Project**
+
+<img src="https://img.shields.io/badge/Status-%5BADD_STATUS%5D-FC466B?style=flat-square" alt="Status" />
+<img src="https://img.shields.io/badge/My_Role-%5BADD_ROLE%5D-3F5EFB?style=flat-square" alt="Role" />
+
+</div>
+
+> **Overview:** [One or two sentences on what StudyMateAI does and who it is for]
+
+| Design Thinking stage | What we did |
+|---|---|
+| 💗 **Empathise** | [Who you listened to and what you learned] |
+| 🔍 **Define** | [The problem statement] |
+| 💡 **Ideate** | [Ideas considered and the one chosen] |
+| 🧩 **Prototype** | [What you built or designed] |
+| 🧪 **Test** | [Feedback received and changes made] |
+
+**Key features:** [Feature 1] · [Feature 2] · [Feature 3]
+
+**Links:** Repository: `[ADD REPOSITORY URL]` · Demo / prototype: `[ADD DEMO URL]`
+
+<a id="stats"></a>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0F2027,50:203A43,100:2C5364&height=110&text=%F0%9F%93%8A%20GitHub%20Statistics&fontSize=32&fontColor=ffffff" width="100%" alt="GitHub Statistics" />
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=limyuxing&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=limyuxing&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=limyuxing&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+</div>
+
+<a id="achievements"></a>
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:F7971E,100:FFD200&height=110&text=%F0%9F%8F%86%20Achievements&fontSize=34&fontColor=ffffff" width="100%" alt="Achievements" />
+
+| Year | Achievement / Certificate | Organisation |
+|:---:|---|---|
+| [Year] | [Award, certificate or competition] | [Organiser] |
+| [Year] | [Award, certificate or competition] | [Organiser] |
+
+<a id="contact"></a>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:00C6FF,100:0072FF&height=90&text=%F0%9F%93%AB%20Let's%20Connect&fontSize=34&fontColor=ffffff" width="100%" alt="Contact" />
+
+<div align="center">
+
+<a href="https://github.com/limyuxing"><img src="https://img.shields.io/badge/GitHub-limyuxing-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:302B63,100:0F0C29&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for visiting" />
+
+</div>
