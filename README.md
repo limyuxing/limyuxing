@@ -50,10 +50,12 @@
 
 | # | Mission | Due | Status | Link |
 |---|---|---|---|---|
-| 1 | TIS Industrial Talk Newsletter | - | - | - |
-| 2 | PC Hardware Assembly | - | ✅ Completed | - |
-| 3 | IoT in Action Report | - | ✅ Completed | - |
-| 4 | Design Thinking: StudyMateAI | - | ⏳ In progress | Coming soon |
+| 1 | PC Hardware Assembly | - | ✅ Completed | - |
+| 2 | NALI 2026 Video | - | ✅ Completed| - |
+| 3 | TIS Industrial Talk Poster  | - | ✅ Completed| - |
+| 4 | TIS Industrial Talk Newsletter | - | ✅ Completed| - |
+| 5 | IoT in Action Report | - | ✅ Completed | - |
+| 6 | Design Thinking: StudyMateAI | - | ⏳ In progress | Coming soon |
 
 <a id="project"></a>
 
