@@ -20,11 +20,11 @@
 
 👨‍💻 About Me
 
-Hello! I’m [YOUR NAME], a computing student at Universiti Teknologi Malaysia (UTM) with a growing passion for technology, programming, and digital innovation.
+Hello! I’m Lim Yu Xing, a computing student at Universiti Teknologi Malaysia (UTM) with a growing passion for technology, programming and digital innovation.
 
-I believe that technology is not just about writing code; it is about understanding problems, developing meaningful solutions, and continuously improving the way people interact with the digital world.
+I believe that technology is not just about writing code; it is about understanding problems, developing meaningful solutions and continuously improving the way people interact with the digital world.
 
-My academic journey has allowed me to explore programming fundamentals, computer hardware, digital logic, information systems, and cybersecurity-related concepts.
+My academic journey has allowed me to explore programming fundamentals, computer hardware, digital logic, information systems and cybersecurity-related concepts.
 
 I am particularly interested in developing my technical knowledge while gaining practical experience through academic projects, collaborative development, and independent learning.
 
