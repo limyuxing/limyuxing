@@ -1,294 +1,355 @@
  <div align="center">
-<!-- HERO BACKGROUND -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DBF3FF,45:91D5F5,100:438BC5&height=250&section=header&text=LIM%20YU%20XING&fontSize=58&fontColor=164B70&fontAlignY=38&desc=COMPUTING%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descSize=15&descColor=245D83&descAlignY=58&animation=fadeIn" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=2586B8&center=true&vCenter=true&width=650&lines=Welcome+to+My+Digital+Space!;Computing+Student+%40+UTM;Exploring+Software+%26+Cybersecurity;Learning+Today%2C+Building+Tomorrow."/>
+<!-- ═══════════════════════════════════════ -->
+<!--              CYBER HEADER              -->
+<!-- ═══════════════════════════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061426,40:0B3555,100:087EAD&height=220&section=header&text=LIM%20YU%20XING&fontSize=48&fontColor=E8F9FF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20NETWORKS%20%26%20SECURITY&descSize=13&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=55DFFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+workspace;Computer+Science+Student+%40+UTM;Exploring+Cybersecurity+%26+Networking;Learning+%E2%80%A2+Building+%E2%80%A2+Improving" alt="Typing SVG"/>
 <br/>
-<img src="https://img.shields.io/badge/USER-limyuxing-DBF3FF?style=for-the-badge&logo=github&logoColor=246B98"/>
-<img src="https://img.shields.io/badge/SYSTEM-UTM-CAE9FA?style=for-the-badge&logo=google-scholar&logoColor=246B98"/>
-<img src="https://img.shields.io/badge/MODE-LEARNING-DFE5FF?style=for-the-badge&logoColor=246B98"/>
+<a href="https://github.com/limyuxing">
+<img src="https://img.shields.io/badge/GitHub-limyuxing-0B1F33?style=for-the-badge&logo=github&logoColor=55DFFF"/>
+</a>
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-087EAD?style=for-the-badge&logo=shield&logoColor=white"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-123B55?style=for-the-badge&logo=academia&logoColor=white"/>
 </div>
 
 ⸻
 
-<!-- 01 ABOUT ME -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:DBF3FF,100:9CCFF0&text=01%20%7C%20ABOUT%20ME&fontSize=27&fontColor=174F75&fontAlign=50&fontAlignY=55" width="100%"/>
-
-👋 Hello, I’m Lim Yu Xing!
-
-┌────────────────────────────────────────────────────┐
-│                 SYSTEM INFORMATION                 │
-├────────────────────────────────────────────────────┤
-│  USER       : Lim Yu Xing                          │
-│  USERNAME   : limyuxing                            │
-│  EDUCATION  : Universiti Teknologi Malaysia        │
-│  FIELD      : Computing                            │
-│  LOCATION   : Malaysia                             │
-│  LANGUAGE   : C++                                  │
-│  EDITOR     : Visual Studio Code                   │
-│  STATUS     : Continuously Learning                │
-└────────────────────────────────────────────────────┘
-
-I’m a Computing student at Universiti Teknologi Malaysia (UTM) with an interest in software development, computer networks, cybersecurity and emerging technologies.
-
-I enjoy exploring new technical concepts, solving problems and developing practical solutions through academic projects.
-
-My goal is to continuously strengthen my technical foundation and become a capable computing professional.
-
-✦ Personal Interests
-
-* Software Development
-* Cybersecurity
-* Computer Networks
-* Artificial Intelligence
-* Internet of Things
-* UI/UX Design
-
-⸻
-
-<!-- 02 TECHNICAL SKILLS -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:DAF4F1,100:9BDDD9&text=02%20%7C%20TECHNICAL%20SKILLS&fontSize=27&fontColor=145C65&fontAlign=50&fontAlignY=55" width="100%"/>
-
-💻 My Technical Environment
-
-$ neofetch --tech-stack
-
-Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp&theme=light"/>
-</p>
-
-Development Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,markdown&theme=light"/>
-</p>
-
-Computing Knowledge
-
-Domain	Knowledge
-Programming	C++ Fundamentals
-Hardware	PC Components & Assembly
-Mathematics	Discrete Mathematics
-Logic	Digital Logic Design
-Systems	Information Systems
-Networking	Computer Networks
-
-Professional Skills
-
-Problem Solving Critical Thinking Teamwork Communication Time Management Video Editing
-
-⸻
-
-<!-- 03 RESEARCH -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:E9E5FF,100:B9B4F0&text=03%20%7C%20RESEARCH%20INTERESTS&fontSize=26&fontColor=49417E&fontAlign=50&fontAlignY=55" width="100%"/>
-
-🔬 Research & Technology Interests
-
-<table>
+<!-- ═══════════════════════════════════════ -->
+<!--              NAVIGATION                -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#0B2035">
 <tr>
-<td width="50%" valign="top">
-
-🔐 Cybersecurity
-
-Exploring information security, secure computing and network protection.
-
-</td>
-<td width="50%" valign="top">
-
-🌐 Computer Networks
-
-Understanding network architecture, connectivity and communication systems.
-
+<td align="center">
+<font color="#55DFFF">
+<b>◈ NAVIGATION TERMINAL ◈</b>
+</font>
+<br/><br/>
+<a href="#about">[ ABOUT ]</a> &nbsp;
+<a href="#arsenal">[ ARSENAL ]</a> &nbsp;
+<a href="#interests">[ INTERESTS ]</a> &nbsp;
+<a href="#projects">[ PROJECTS ]</a>
+<br/><br/>
+<a href="#statistics">[ STATISTICS ]</a> &nbsp;
+<a href="#achievements">[ ACHIEVEMENTS ]</a> &nbsp;
+<a href="#contact">[ CONTACT ]</a>
 </td>
 </tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--                 ABOUT                   -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#0B2035">
 <tr>
-<td width="50%" valign="top">
+<td>
+<h2><font color="#55DFFF">01 / IDENTITY PROFILE</font></h2>
+<img align="right" width="110" src="https://img.shields.io/badge/UTM-Student-087EAD?style=for-the-badge&logo=google-scholar&logoColor=white"/>
 
-🤖 Artificial Intelligence
+Hello, I’m Lim Yu Xing!
 
-Exploring intelligent applications and AI-supported solutions.
+I am a Computer Science student at Universiti Teknologi Malaysia (UTM), focusing on Computer Networks and Security.
 
-</td>
-<td width="50%" valign="top">
+I am passionate about technology, programming, networking and cybersecurity. I enjoy exploring how digital systems work, developing technical knowledge and applying what I learn through academic and practical projects.
 
-💻 Software Development
+My current journey involves building a strong foundation in programming, understanding computer systems and exploring the fundamentals of network security.
 
-Developing programming skills and understanding application development.
+EDUCATION
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+* 🎓 Universiti Teknologi Malaysia (UTM)
+* 💻 Computer Science – Computer Networks and Security
+* 📍 Johor Bahru, Malaysia
 
-📡 Internet of Things
+PERSONAL MISSION
 
-Learning about connected devices, sensors and smart systems.
-
-</td>
-<td width="50%" valign="top">
-
-🎨 UI/UX Design
-
-Exploring user-centered design and interactive prototyping.
+To continuously develop my technical abilities, strengthen my cybersecurity knowledge and become a capable technology professional.
 
 </td>
 </tr>
 </table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--              TECHNICAL SKILLS          -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#0D2940">
+<tr>
+<td>
+<h2><font color="#55DFFF">02 / TECHNICAL ARSENAL</font></h2>
 
-⸻
+PROGRAMMING LANGUAGES
 
-<!-- 04 PROJECTS -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:FFF0E6,100:F7C9AD&text=04%20%7C%20FEATURED%20PROJECTS&fontSize=26&fontColor=804E38&fontAlign=50&fontAlignY=55" width="100%"/>
+<p>
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="45" alt="C++"/>
+</p>
 
-🚀 Project Repository
+DEVELOPMENT TOOLS
 
-[01] StudyMateAI — Design Thinking Project
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code and Figma"/>
+</p>
 
-<img src="https://img.shields.io/badge/PROJECT-Design%20Thinking-91CFF0?style=flat-square"/>
-<img src="https://img.shields.io/badge/TOOL-Figma-B9B4F0?style=flat-square"/>
+TECHNICAL FOUNDATION
+
+Category	Learning Areas
+Programming	C++ Fundamentals
+Computer Science	Discrete Mathematics
+Digital Systems	Digital Logic
+Networking	Computer Networks
+Cybersecurity	Network and Information Security
+Development	Git, GitHub, Markdown
+Design	Figma, UI Prototyping
+
+CURRENT DEVELOPMENT
+
+* Strengthening C++ programming fundamentals.
+* Practising problem-solving and algorithmic thinking.
+* Understanding digital logic and computer architecture.
+* Exploring networking and cybersecurity concepts.
+
+SYSTEM NOTE: Skills listed represent current learning areas, not professional certifications or claimed mastery.
+
+</td>
+</tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--             RESEARCH INTERESTS         -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#102D43">
+<tr>
+<td>
+<h2><font color="#55DFFF">03 / CYBER RESEARCH INTERESTS</font></h2>
+
+AREAS OF EXPLORATION
+
+<table width="100%">
+<tr>
+<td width="50%" bgcolor="#153B55" align="center">
+<br/>
+<img src="https://img.shields.io/badge/01-Network_Security-087EAD?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<br/><br/>
+Network protection, secure communication and infrastructure.
+<br/><br/>
+</td>
+<td width="50%" bgcolor="#153B55" align="center">
+<br/>
+<img src="https://img.shields.io/badge/02-Cybersecurity-087EAD?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+<br/><br/>
+Information security, digital threats and security awareness.
+<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" bgcolor="#153B55" align="center">
+<br/>
+<img src="https://img.shields.io/badge/03-Computer_Networks-087EAD?style=for-the-badge&logo=cisco&logoColor=white"/>
+<br/><br/>
+Networking technologies, communication and connectivity.
+<br/><br/>
+</td>
+<td width="50%" bgcolor="#153B55" align="center">
+<br/>
+<img src="https://img.shields.io/badge/04-AI_%26_IoT-087EAD?style=for-the-badge&logo=arduino&logoColor=white"/>
+<br/><br/>
+Artificial intelligence, smart systems and connected devices.
+<br/><br/>
+</td>
+</tr>
+</table>
+
+LONG-TERM DIRECTION
+
+Building a deeper understanding of computer networks, cybersecurity principles and secure digital infrastructure.
+
+</td>
+</tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--             FEATURED PROJECTS          -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#0B2035">
+<tr>
+<td>
+<h2><font color="#55DFFF">04 / PROJECT DATABASE</font></h2>
+
+[ PROJECT 001 ]
+
+🧠 StudyMateAI – Design Thinking Project
+
+<img src="https://img.shields.io/badge/PROJECT-Design_Thinking-087EAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/AREA-EdTech-123B55?style=flat-square"/>
+<img src="https://img.shields.io/badge/TOOL-Figma-087EAD?style=flat-square&logo=figma"/>
 
 Overview
 
-StudyMateAI is a student-centered Design Thinking project that explores how AI-supported solutions can help students manage academic responsibilities.
+StudyMateAI is an academic Design Thinking project focused on exploring how AI-powered solutions and user-centred design can improve students’ study experiences and academic organisation.
 
-My Contributions
+Project Focus
 
-* Worked on Phase 4 and Phase 5.
-* Participated in the development of the proposed solution.
-* Designed high-fidelity UI mockups and prototypes using Figma.
-* Handled project video editing.
+* Understanding students’ learning challenges.
+* Conducting user research and gathering feedback.
+* Identifying problems through the Design Thinking process.
+* Developing a proposed AI-powered study solution.
+* Creating high-fidelity user interface mockups in Figma.
+* Designing interactive application prototypes.
 
-Key Learning
+Design Thinking Process
 
-* Design Thinking methodology.
-* UI/UX design.
-* User-centered problem solving.
-* Team collaboration.
-* Technology-based innovation.
+Empathise → Define → Ideate → Prototype → Test
 
-Repository: [Add your actual repository URL]
+Repository: [Add StudyMateAI repository link here]
 
 ⸻
 
-[02] PC Assembly Practical Project
+[ PROJECT 002 ]
 
-<img src="https://img.shields.io/badge/PROJECT-Hardware%20Assembly-91CFF0?style=flat-square"/>
+🖥️ PC Assembly Lab
+
+<img src="https://img.shields.io/badge/PROJECT-Hardware_Assembly-087EAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/AREA-Computer_Hardware-123B55?style=flat-square"/>
 
 Overview
 
-A practical activity focused on understanding computer hardware components and PC assembly.
+A practical academic activity involving computer hardware components and the PC assembly process.
 
-Key Components
+Learning Areas
 
-* CPU and cooling fan.
-* Motherboard.
-* RAM.
-* HDD.
-* Power Supply Unit.
+* Motherboard and component identification.
+* CPU and cooling system.
+* RAM and storage devices.
+* Power supply unit (PSU).
+* Understanding computer hardware architecture.
 
-Repository: [Add your actual repository URL]
-
-⸻
-
-[03] IoT in Action — Industry Talk Report
-
-<img src="https://img.shields.io/badge/PROJECT-IoT-91CFF0?style=flat-square"/>
-
-Overview
-
-An academic report exploring IoT technology and its application in smart agriculture.
-
-Key Learning
-
-* Sensors and actuators.
-* ESP32 and Wi-Fi communication.
-* IoT architecture.
-* AIoT and autonomous systems.
-* Data management and cybersecurity.
-
-Repository: [Add your actual repository URL]
+Repository: [Add PC Assembly repository link here]
 
 ⸻
 
-<!-- 05 STATISTICS -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:DDEEFF,100:9CCBF0&text=05%20%7C%20GITHUB%20STATISTICS&fontSize=26&fontColor=20577F&fontAlign=50&fontAlignY=55" width="100%"/>
+[ PROJECT 003 ]
 
-📊 GitHub Analytics
+📡 IoT in Action – Academic Report
 
+<img src="https://img.shields.io/badge/AREA-Internet_of_Things-087EAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/FOCUS-Smart_Agriculture-123B55?style=flat-square"/>
+
+Exploring real-world IoT applications, including sensors, ESP32, connectivity, smart agriculture and AIoT through an industry-talk academic report.
+
+Repository: [Add IoT report link here]
+
+</td>
+</tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--             GITHUB STATISTICS          -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#0D2940">
+<tr>
+<td>
+<h2><font color="#55DFFF">05 / GITHUB ACTIVITY MONITOR</font></h2>
 <div align="center">
 
-GitHub Overview
+GITHUB STATISTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=limyuxing&show_icons=true&theme=default&bg_color=EFF8FF&title_color=2878A8&text_color=46677F&icon_color=3B9AC5&border_color=B9DDF2"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limyuxing&layout=compact&theme=default&bg_color=EFF8FF&title_color=2878A8&text_color=46677F&border_color=B9DDF2"/>
+<img src="https://github-readme-stats.vercel.app/api?username=limyuxing&show_icons=true&hide_border=true&bg_color=0B2035&title_color=55DFFF&icon_color=55DFFF&text_color=D7EAF5&ring_color=55DFFF&include_all_commits=true" width="100%" alt="GitHub statistics"/>
 
-Contribution Streak
+PROGRAMMING LANGUAGE DISTRIBUTION
 
-<img width="75%" src="https://streak-stats.demolab.com?user=limyuxing&theme=default&background=EFF8FF&ring=3696C5&fire=6B8FD6&currStreakLabel=2878A8&sideLabels=46677F&dates=7897AA&border=B9DDF2"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=limyuxing&layout=compact&hide_border=true&bg_color=0B2035&title_color=55DFFF&text_color=D7EAF5" width="100%" alt="Top programming languages"/>
 
-Contribution Graph
+CONTRIBUTION STREAK
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=limyuxing&bg_color=EFF8FF&color=2878A8&line=54A8D3&point=7B85D6&area=true&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=limyuxing&theme=transparent&hide_border=true&background=0B2035&ring=55DFFF&fire=55DFFF&currStreakLabel=55DFFF&sideLabels=D7EAF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=91B8D0" width="100%" alt="GitHub contribution streak"/>
+
+CONTRIBUTION ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=limyuxing&bg_color=0B2035&color=55DFFF&line=168BC0&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 </div>
 
-⸻
+MONITORING NOTE: These cards retrieve live information from external services. They will populate as your GitHub activity grows.
 
-<!-- 06 ACHIEVEMENTS -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:FFF5D9,100:F4D99A&text=06%20%7C%20ACHIEVEMENTS%20%26%20GOALS&fontSize=25&fontColor=785D28&fontAlign=50&fontAlignY=55" width="100%"/>
+</td>
+</tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--                ACHIEVEMENTS            -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#102D43">
+<tr>
+<td>
+<h2><font color="#55DFFF">06 / ACHIEVEMENTS & MILESTONES</font></h2>
 
-🏆 Learning Milestones
+ACADEMIC JOURNEY
 
-Current Experience
+Milestone	Status
+A-Level studies – Sunway College	Completed
+UTM Computer Science journey	In progress
+PC Assembly Lab	Completed
+NALI 2026 academic project	Completed
+StudyMateAI Design Thinking	In progress
 
-* Computing studies at UTM.
-* C++ programming practice.
-* StudyMateAI Design Thinking project.
-* Practical PC assembly experience.
-* IoT industry-talk report.
+CERTIFICATION RECORD
 
-Future Roadmap
+* Professional certifications: To be updated.
+* Cybersecurity certifications: To be updated.
+* Technical workshops: To be updated.
 
-╔══════════════════════════════════════════╗
-║             DEVELOPMENT ROADMAP          ║
-╠══════════════════════════════════════════╣
-║  [ ] Improve C++ programming             ║
-║  [ ] Build more software projects        ║
-║  [ ] Strengthen networking knowledge     ║
-║  [ ] Explore cybersecurity               ║
-║  [ ] Develop practical applications      ║
-║  [ ] Expand GitHub portfolio             ║
-╚══════════════════════════════════════════╝
+MY DEVELOPMENT PRINCIPLE
 
-⸻
+Every project is an opportunity to learn something new. Every challenge is an opportunity to improve.
 
-<!-- 07 CONTACT -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=85&color=0:E7E9FF,100:B8C6F4&text=07%20%7C%20CONTACT%20INFORMATION&fontSize=25&fontColor=414B86&fontAlign=50&fontAlignY=55" width="100%"/>
+</td>
+</tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--                CONTACT                 -->
+<!-- ═══════════════════════════════════════ -->
+<table width="100%" bgcolor="#0B2035">
+<tr>
+<td>
+<h2><font color="#55DFFF">07 / ESTABLISH CONNECTION</font></h2>
 
-📬 Let’s Connect!
+Interested in technology, academic projects and opportunities to learn and collaborate.
 
-I’m always interested in learning, sharing ideas and connecting with people who are passionate about technology.
+DIGITAL CONNECTION POINTS
 
 <div align="center">
 <a href="https://github.com/limyuxing">
-<img src="https://img.shields.io/badge/GitHub-limyuxing-DBF3FF?style=for-the-badge&logo=github&logoColor=246B98"/>
+<img src="https://img.shields.io/badge/GitHub-Visit_Profile-55DFFF?style=for-the-badge&logo=github&logoColor=071526"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-DCEAFF?style=for-the-badge&logo=linkedin&logoColor=2867B2"/>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-087EAD?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL_ADDRESS">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-E6EFFF?style=for-the-badge&logo=gmail&logoColor=5579B8"/>
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-123B55?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </div>
 
-⸻
+CONTACT DETAILS
 
+* GitHub: @limyuxing
+* LinkedIn: Add your actual profile URL.
+* Email: Add your preferred professional email.
+
+</td>
+</tr>
+</table>
+<br/>
+<!-- ═══════════════════════════════════════ -->
+<!--                FOOTER                  -->
+<!-- ═══════════════════════════════════════ -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DBF3FF,50:91D5F5,100:438BC5&height=150&section=footer&text=THANK%20YOU%20FOR%20VISITING&fontSize=22&fontColor=164B70&fontAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087EAD,50:0B3555,100:061426&height=120&section=footer"/>
+<font color="#55DFFF">
 
-SYSTEM STATUS: CONTINUOUSLY LEARNING
+[ END OF TRANSMISSION ]
 
-Learn • Explore • Create • Innovate
+</font>
 
-<img src="https://komarev.com/ghpvc/?username=limyuxing&label=PROFILE+VIEWS&color=69B9E6&style=flat-square"/>
+LEARN // BUILD // SECURE // REPEAT
+
+Designed and maintained by Lim Yu Xing | 2026
+
+<img src="https://komarev.com/ghpvc/?username=limyuxing&style=flat-square&color=087EAD&label=PROFILE+VISITORS"/>
 </div>
