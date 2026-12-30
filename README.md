@@ -87,5 +87,3 @@
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-04201E?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
 <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-04201E?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
 </p>
-
-
