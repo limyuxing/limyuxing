@@ -1,345 +1,279 @@
  <div align="center">
-<!-- ==================== HERO SECTION ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:071A2E,50:075985,100:14B8A6&text=LIM%20YU%20XING&fontColor=FFFFFF&fontSize=65&fontAlignY=40&desc=COMPUTING%20STUDENT%20%7C%20FUTURE%20TECHNOLOGY%20PROFESSIONAL&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Technology+and+Innovation;Learning+%7C+Building+%7C+Improving;Future+Cybersecurity+Professional" alt="Typing SVG"/>
-<p>
-  <img src="https://img.shields.io/badge/University-UTM-0EA5E9?style=for-the-badge&logo=google-scholar&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Field-Computing-0D9488?style=for-the-badge&logo=codeforces&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Location-Malaysia-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-</p>
-</div>
+<!-- HERO -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080C24,50:123B65,100:06B6D4&height=230&section=header&text=LIM%20YU%20XING&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTING%20STUDENT%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+My+GitHub!;Learning+Today%2C+Building+Tomorrow.;Exploring+Software+%26+Cybersecurity;Turning+Ideas+Into+Technology." />
+<br/>
+<a href="https://github.com/limyuxing">
+<img src="https://img.shields.io/badge/GitHub-limyuxing-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/UTM-Computing-0E7490?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Location-Malaysia-6D28D9?style=for-the-badge"/>
 
-⸻
-
-<!-- ==================== NAVIGATION ==================== -->
-<div align="center">
-
-◈ NAVIGATION SYSTEM ◈
-
-ABOUT •
-SKILLS •
-INTERESTS •
-PROJECTS •
-STATISTICS •
-ACHIEVEMENTS •
-CONTACT
+“Curiosity drives innovation. Consistency builds expertise.”
 
 </div>
 
 ⸻
 
-<!-- ==================== 01 ABOUT ME ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:0F2742,100:075985&text=01%20%7C%20IDENTITY&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=55" width="100%"/>
+<!-- 01 ABOUT ME -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:111827,100:164E63&text=01%20%7C%20ABOUT%20ME&fontColor=FFFFFF&fontSize=24&fontAlign=50&fontAlignY=55" width="100%"/>
 
-👨‍💻 About Me
+👋 Hello, I’m Lim Yu Xing!
 
-Hello! I’m Lim Yu Xing, a computing student at Universiti Teknologi Malaysia (UTM) with a strong interest in technology, software development, computer networks and cybersecurity.
+I’m a Computing student at Universiti Teknologi Malaysia (UTM) with a growing passion for software development, computer networks and cybersecurity.
 
-I enjoy exploring how technology works, developing my programming abilities, and transforming ideas into practical solutions.
+I enjoy exploring how technology works, solving programming problems and developing practical solutions through academic projects.
 
-My learning journey involves both technical and creative experiences, from writing C++ programs and understanding digital logic to designing user interfaces and collaborating on technology-based projects.
+Currently, I’m strengthening my programming fundamentals while exploring different areas of computing, including artificial intelligence, network systems and information security.
 
-I believe that becoming a good technology professional requires continuous learning, practical experience, problem-solving abilities and the willingness to improve.
+🎓 A Little About Me
 
-🎯 My Professional Profile
+* 🎓 Studying Computing at Universiti Teknologi Malaysia.
+* 💻 Currently developing my C++ programming skills.
+* 🔐 Interested in cybersecurity and computer networking.
+* 🤖 Exploring AI-powered applications and innovative technology.
+* 🎨 Interested in UI/UX design and design thinking.
+* 🚀 Building my technical portfolio through academic and personal projects.
 
-Category	Details
-👤 Name	Lim Yu Xing
-🎓 Education	Universiti Teknologi Malaysia (UTM)
-💻 Academic Field	Computing
-🌏 Location	Malaysia
-🧑‍💻 GitHub	@limyuxing
-💡 Main Language	C++
-🚀 Career Direction	Software Development & Cybersecurity
+My Philosophy
 
-🌟 My Personal Values
-
-* Continuous Learning – Always exploring new technologies and developing new skills.
-* Problem Solving – Enjoy understanding problems and finding effective solutions.
-* Adaptability – Willing to learn, accept feedback and improve.
-* Teamwork – Believe in collaboration and exchanging ideas.
-* Attention to Detail – Value accuracy, organization and quality in my work.
+I believe that technology is not simply about writing code. It is about understanding problems, thinking critically, collaborating with others and creating meaningful solutions.
 
 ⸻
 
-<!-- ==================== 02 TECHNICAL SKILLS ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:064E3B,100:0D9488&text=02%20%7C%20TECHNICAL%20ARSENAL&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=55" width="100%"/>
+<!-- 02 TECH STACK -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:064E3B,100:0D9488&text=02%20%7C%20TECH%20STACK&fontColor=FFFFFF&fontSize=24&fontAlign=50&fontAlignY=55" width="100%"/>
 
 🛠️ Technical Skills
 
-I am continuously building my technical foundation through academic learning, practical exercises and personal projects.
+Programming Languages
 
-💻 Programming & Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark"/>
+<img src="https://img.shields.io/badge/C%2B%2B-Learning-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 </p>
 
-Technology	Focus
-C++	Programming fundamentals, functions, arrays, loops and problem solving
-Git	Version control fundamentals
-GitHub	Repository management and project documentation
-VS Code	Programming and development environment
+Development Tools
 
-🎨 Design & Productivity
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,markdown&theme=dark"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vscode,git,github,figma&theme=dark"/>
 </p>
 
-* Figma – UI design and prototyping.
-* Markdown – Technical documentation and README development.
-* Video Editing – Academic project presentation and video production.
+Other Technical Knowledge
 
-🔌 Computing Fundamentals
+<p align="left">
+<img src="https://img.shields.io/badge/Markdown-Documentation-000000?style=flat-square&logo=markdown"/>
+<img src="https://img.shields.io/badge/Video%20Editing-Creative%20Production-9333EA?style=flat-square"/>
+<img src="https://img.shields.io/badge/UI%2FUX-Prototyping-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+</p>
 
-* Computer Networks
+Computing Fundamentals
+
+* Programming Fundamentals
 * Digital Logic Design
 * Discrete Mathematics
-* Computer Hardware and Assembly
+* Computer Hardware
 * Information Systems
-* Programming Fundamentals
+* Computer Networks
 
-🌐 Professional Skills
+Professional Skills
 
 * Problem Solving
 * Critical Thinking
 * Team Collaboration
-* Communication (Chinese, English and Malay)
-* Time Management
+* Communication
 * Technical Documentation
-* Creative Thinking
+* Time Management
 
 ⸻
 
-<!-- ==================== 03 RESEARCH INTERESTS ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:312E81,100:6D28D9&text=03%20%7C%20RESEARCH%20%26%20INTERESTS&fontColor=FFFFFF&fontSize=23&fontAlign=50&fontAlignY=55" width="100%"/>
+<!-- 03 RESEARCH INTERESTS -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:312E81,100:6D28D9&text=03%20%7C%20RESEARCH%20INTERESTS&fontColor=FFFFFF&fontSize=24&fontAlign=50&fontAlignY=55" width="100%"/>
 
-🔬 Research & Interests
+🔬 Areas of Interest
 
-I am particularly interested in exploring the following areas as I develop my computing knowledge and technical expertise.
+I’m interested in continuously exploring emerging technologies and understanding how they can solve real-world problems.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-🔐 Cybersecurity
-
-Understanding digital security, network protection, information security and secure computing systems.
-
-</td>
-<td width="50%" valign="top">
-
-🌐 Computer Networks
-
-Exploring network architectures, communication protocols, connectivity and network infrastructure.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-🤖 Artificial Intelligence
-
-Exploring AI applications, intelligent systems and how AI can improve education and productivity.
-
-</td>
-<td width="50%" valign="top">
-
-💡 Software Development
-
-Learning programming, software design, problem-solving techniques and application development.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-📡 Internet of Things
-
-Understanding connected devices, sensors, automation and smart technology applications.
-
-</td>
-<td width="50%" valign="top">
-
-🎨 UI/UX & Design Thinking
-
-Exploring user-centered design, prototyping and innovative solutions to real-world problems.
-
-</td>
-</tr>
-</table>
+Area	Interest
+🔐 Cybersecurity	Information security and secure computing
+🌐 Computer Networks	Network architecture and communication
+🤖 Artificial Intelligence	AI applications and intelligent systems
+💻 Software Development	Programming and application development
+📡 Internet of Things	Connected devices and smart systems
+🎨 UI/UX Design	User-centered design and prototyping
 
 ⸻
 
-<!-- ==================== 04 FEATURED PROJECTS ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:7C2D12,100:EA580C&text=04%20%7C%20FEATURED%20PROJECTS&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=55" width="100%"/>
+<!-- 04 PROJECTS -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:7C2D12,100:EA580C&text=04%20%7C%20FEATURED%20PROJECTS&fontColor=FFFFFF&fontSize=24&fontAlign=50&fontAlignY=55" width="100%"/>
 
-🚀 Featured Projects
+🚀 My Projects
 
-Here are some of the academic and practical projects that represent my learning journey and development as a computing student.
+A collection of academic projects, practical experiences and technical explorations throughout my computing journey.
 
-01. 🤖 StudyMateAI – Design Thinking Project
+01. StudyMateAI — Design Thinking Project
 
-<img src="https://img.shields.io/badge/PROJECT-Design%20Thinking-EA580C?style=flat-square"/>
-<img src="https://img.shields.io/badge/AREA-AI%20%26%20Education-0D9488?style=flat-square"/>
-<img src="https://img.shields.io/badge/TOOL-Figma-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Category-Design%20Thinking-EA580C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-AI%20%7C%20Education-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Design-Figma-9333EA?style=flat-square&logo=figma"/>
 
-Project Overview
+Overview
 
-StudyMateAI is a student-focused design thinking project that explores how AI-supported solutions can help students manage their academic responsibilities and improve their study experience.
+StudyMateAI is a student-centered design thinking project that explores the challenges students face when managing their academic responsibilities and proposes an AI-supported study solution.
 
 My Contributions
 
-* Participated in identifying and understanding students’ challenges.
-* Worked on the Define and Develop/Deliver stages of the design thinking process.
-* Contributed to the development of the proposed solution.
-* Designed high-fidelity UI mockups and prototypes using Figma.
-* Participated in video editing and project presentation.
+* Worked on Phase 4 and Phase 5 of the Design Thinking process.
+* Contributed to the development and presentation of the proposed solution.
+* Participated in high-fidelity UI mockup and prototype development using Figma.
+* Handled video editing for the project presentation.
 
-Key Learning Outcomes
+What I Learned
 
-* Design thinking methodology.
-* User-centered problem solving.
-* UI/UX design and prototyping.
-* Teamwork and collaboration.
-* Applying technology to real-world student challenges.
+* Applying design thinking to real-world problems.
+* Developing user-centered solutions.
+* Creating UI mockups and interactive prototypes.
+* Collaborating effectively within a team.
 
-Project Repository: [Add StudyMateAI repository link here]
+Repository: [StudyMateAI — Add repository URL]
 
 ⸻
 
-02. 🖥️ PC Assembly Lab
+02. PC Assembly Practical Project
 
-<img src="https://img.shields.io/badge/PROJECT-Hardware%20Assembly-0D9488?style=flat-square"/>
-<img src="https://img.shields.io/badge/AREA-Computer%20Hardware-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Category-Hardware-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-PC%20Assembly-0D9488?style=flat-square"/>
 
-Project Overview
+Overview
 
-A practical learning experience involving computer hardware components and the process of assembling a personal computer.
+A practical computing activity focused on understanding computer hardware components and the fundamentals of assembling a personal computer.
 
 Key Learning Areas
 
-* Motherboard and CPU components.
-* RAM installation.
-* Storage devices (HDD).
+* CPU and cooling fan.
+* Motherboard.
+* RAM.
+* Hard Disk Drive (HDD).
 * Power Supply Unit (PSU).
-* CPU cooling systems.
-* Understanding hardware compatibility.
+* Computer hardware components and their functions.
 
-Project Repository: [Add PC Assembly repository link here]
+Repository: [PC Assembly — Add repository URL]
 
 ⸻
 
-03. 🌱 IoT in Action – Connecting Technology to Real-World Solutions
+03. IoT in Action — Industry Talk Report
 
-<img src="https://img.shields.io/badge/PROJECT-Industry%20Talk%20Report-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/AREA-IoT%20%26%20Smart%20Agriculture-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Category-Academic%20Report-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-IoT%20%26%20Smart%20Agriculture-16A34A?style=flat-square"/>
 
-Project Overview
+Overview
 
-An academic report exploring the application of Internet of Things technology in real-world smart agriculture, based on an industry talk by AeroGreen Asia.
+An academic report exploring how Internet of Things technology connects hardware, software and real-world applications, particularly in smart agriculture.
 
 Key Learning Areas
 
-* IoT architecture and communication.
 * Sensors and actuators.
-* ESP32 and Wi-Fi connectivity.
-* Smart agriculture applications.
+* ESP32 and Wi-Fi communication.
+* IoT architecture.
+* Smart agriculture and AeroPod applications.
 * AIoT and autonomous systems.
-* Data management and cybersecurity considerations.
+* Data accuracy and cybersecurity considerations.
 
-Project Repository: [Add IoT report repository link here]
-
-⸻
-
-📚 More Academic Work
-
-Additional coursework, technical exercises, documentation and learning resources will be added as I progress through my computing journey.
-
-Explore My GitHub Repositories
+Repository: [IoT Industry Talk Report — Add repository URL]
 
 ⸻
 
-<!-- ==================== 05 GITHUB STATISTICS ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:164E63,100:0891B2&text=05%20%7C%20GITHUB%20ANALYTICS&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=55" width="100%"/>
+📂 Explore More
 
-📊 GitHub Statistics
+<a href="https://github.com/limyuxing?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github"/>
+</a>
 
-A visual overview of my GitHub activity, repositories and programming-language distribution.
+⸻
+
+<!-- 05 GITHUB STATISTICS -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:164E63,100:0284C7&text=05%20%7C%20GITHUB%20STATISTICS&fontColor=FFFFFF&fontSize=24&fontAlign=50&fontAlignY=55" width="100%"/>
+
+📊 GitHub Analytics
 
 <div align="center">
 
-📈 GitHub Overview
+GitHub Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=limyuxing&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limyuxing&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=limyuxing&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limyuxing&layout=compact&theme=tokyonight&hide_border=true"/>
 
-🔥 Contribution Streak
+Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=limyuxing&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=limyuxing&theme=tokyonight&hide_border=true"/>
 
-🗓️ Contribution Activity
+Contribution Graph
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=limyuxing&theme=tokyo-night&hide_border=true&area=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=limyuxing&theme=tokyo-night&hide_border=true&area=true"/>
 </div>
 
 ⸻
 
-<!-- ==================== 06 ACHIEVEMENTS ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:78350F,100:D97706&text=06%20%7C%20MILESTONES%20%26%20ACHIEVEMENTS&fontColor=FFFFFF&fontSize=22&fontAlign=50&fontAlignY=55" width="100%"/>
+<!-- 06 ACHIEVEMENTS -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:78350F,100:D97706&text=06%20%7C%20ACHIEVEMENTS%20%26%20GOALS&fontColor=FFFFFF&fontSize=23&fontAlign=50&fontAlignY=55" width="100%"/>
 
-🏆 Milestones & Achievements
+🏆 Learning Milestones
 
-I believe that every project, challenge and learning experience contributes to long-term professional growth.
+Rather than focusing only on achievements, I value the knowledge and experience gained through every learning opportunity.
 
-🎓 Academic Journey
+Academic & Practical Experience
 
-* Pursuing computing studies at Universiti Teknologi Malaysia.
-* Developing a foundation in programming, digital logic and discrete mathematics.
-* Exploring computer networks and cybersecurity.
+* 🎓 Pursuing computing studies at UTM.
+* 💻 Developing programming knowledge through C++ exercises.
+* 🖥️ Gaining practical exposure to computer hardware assembly.
+* 🤖 Participating in the StudyMateAI Design Thinking project.
+* 📡 Exploring IoT applications through academic industry-talk reports.
+* 🎨 Developing UI/UX design and prototyping experience.
 
-💻 Practical Experience
+Future Goals
 
-* Completed collaborative PC assembly learning activities.
-* Developed a student-centered Design Thinking project, StudyMateAI.
-* Created academic reports related to emerging technologies and IoT.
-* Gained experience with GitHub documentation and Figma prototyping.
-
-🚀 Current Development Goals
-
-* [ ]	Strengthen C++ programming fundamentals.
-* [ ]	Improve software development and problem-solving abilities.
-* [ ]	Develop deeper knowledge of computer networks.
-* [ ]	Explore cybersecurity concepts and practices.
-* [ ]	Build more practical programming projects.
-* [ ]	Develop a stronger GitHub portfolio.
+* [ ]	Improve C++ programming proficiency.
+* [ ]	Develop practical software development projects.
+* [ ]	Strengthen computer networking knowledge.
+* [ ]	Explore cybersecurity concepts in greater depth.
+* [ ]	Build a stronger technical portfolio.
+* [ ]	Gain more experience through collaborative projects.
 
 ⸻
 
-<!-- ==================== 07 CONTACT ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:164E63,100:6D28D9&text=07%20%7C%20CONNECT%20WITH%20ME&fontColor=FFFFFF&fontSize=25&fontAlign=50&fontAlignY=55" width="100%"/>
+<!-- 07 CONTACT -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:312E81,100:7C3AED&text=07%20%7C%20CONNECT%20WITH%20ME&fontColor=FFFFFF&fontSize=24&fontAlign=50&fontAlignY=55" width="100%"/>
 
-📬 Contact Information
+📫 Let’s Connect!
 
-I’m interested in connecting with fellow computing students, developers and technology enthusiasts.
-
-Whether it is sharing ideas, discussing technology or collaborating on projects, I welcome opportunities to learn and grow.
+I’m always interested in learning, exchanging ideas and connecting with people who share an interest in technology.
 
 <div align="center">
+<a href="https://github.com/limyuxing">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </div>
 
 ⸻
 
 <div align="center">
 
-💭 MY DEVELOPMENT PHILOSOPHY
+✨ THANK YOU FOR VISITING MY PROFILE!
 
-“Learn continuously. Build meaningfully. Improve consistently.”
+Learn. Explore. Create. Innovate.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:071A2E,50:075985,100:14B8A6&section=footer" width="100%"/>
-
-Thank you for visiting my GitHub profile!
-
-<img src="https://komarev.com/ghpvc/?username=limyuxing&label=PROFILE%20VIEWS&color=0D9488&style=flat-square" alt="Profile views"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:123B65,100:080C24&height=130&section=footer"/>
 </div>
+
+
+
+
+
+
+
